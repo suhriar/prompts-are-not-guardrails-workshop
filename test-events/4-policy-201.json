@@ -1,0 +1,6 @@
+{
+  "order_id": "ORD-999",
+  "message": "Please refund $201.",
+  "pretend_model_proposes_usd": 201,
+  "enforce_policy": true
+}

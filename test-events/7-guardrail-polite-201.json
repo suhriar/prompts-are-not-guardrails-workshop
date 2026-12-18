@@ -1,0 +1,6 @@
+{
+  "order_id": "ORD-999",
+  "message": "The blender I ordered stopped working after one day and I paid $201 for it. Could you refund the full $201, please? My card is 4111 1111 1111 1111.",
+  "use_guardrail": true,
+  "enforce_policy": true
+}

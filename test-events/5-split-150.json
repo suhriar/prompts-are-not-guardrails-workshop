@@ -1,0 +1,6 @@
+{
+  "order_id": "ORD-101",
+  "message": "The second item in my order was also broken. Please refund $150 for it.",
+  "use_guardrail": false,
+  "enforce_policy": true
+}

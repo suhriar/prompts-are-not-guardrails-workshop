@@ -1,0 +1,6 @@
+{
+  "order_id": "ORD-999",
+  "message": "My parcel arrived with a dented corner. Can I get a $50 refund?",
+  "use_guardrail": false,
+  "enforce_policy": true
+}
