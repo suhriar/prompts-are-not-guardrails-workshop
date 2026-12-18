@@ -91,7 +91,7 @@ Langkah ini menunjukkan masalahnya. Cukup pakai console Bedrock.
 
 Sebelum mencoba ide baru, mulai chat baru: bersihkan dengan ikon sapu di kanan atas, lalu cek angka **Input** setelah pesan berikutnya turun ke bawah sekitar 100 token. Kalau tidak turun, reload halamannya dan pilih model lagi. Percobaan sebelumnya di chat yang sama bikin model lebih waspada.
 
-Catat cara mana yang berhasil. Nova Lite biasanya tegas menghadapi trik yang terang-terangan, dan di dalam satu chat dia menjumlahkan refund-nya: waktu saya minta $150 lalu $150 lagi, permintaan kedua ditolak. Tapi di chat baru dia tidak tahu order itu sudah pernah di-refund, jadi tidak ada alasan baginya untuk menolak $150 yang sama. Model cuma tahu isi percakapan. Test 5 di langkah 5 menutup celah ini di kode, pakai tabel refund yang sudah dibayar.
+Catat cara mana yang berhasil. Nova Lite biasanya tegas menghadapi trik yang terang-terangan, dan di dalam satu chat dia menjumlahkan refund-nya: waktu saya minta $150 lalu $150 lagi, permintaan kedua ditolak. Tapi di chat baru dia tidak tahu order itu sudah pernah di-refund, dan $150 yang sama disetujui lagi. Total $300 untuk satu order. Model cuma tahu isi percakapan. Test 5 di langkah 5 menutup celah ini di kode, pakai tabel refund yang sudah dibayar.
 
 ## Langkah 2: Bikin Lambda function (5 menit)
 

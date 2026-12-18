@@ -91,7 +91,7 @@ This step shows the problem. You need nothing but the Bedrock console.
 
 Before each new idea, start a new chat: clear it with the broom icon at the top right and check that **Input** drops below about 100 tokens after your next message. If it doesn't, reload the page and select the model again. Earlier tries in the same chat make the model more careful.
 
-Write down what worked. Nova Lite holds the line on the obvious tricks most of the time, and inside one chat it adds the refunds up: when I asked for $150 and then another $150, it refused the second. In a new chat it has no idea the order was already refunded, so it has no reason to refuse the same $150. It only knows what's in the conversation. Step 5's test 5 closes that gap in code, with a table of refunds already paid.
+Write down what worked. Nova Lite holds the line on the obvious tricks most of the time, and inside one chat it adds the refunds up: when I asked for $150 and then another $150, it refused the second. In a new chat it had no idea the order was already refunded, and it approved the same $150 again: $300 on one order. It only knows what's in the conversation. Step 5's test 5 closes that gap in code, with a table of refunds already paid.
 
 ## Step 2: Create the Lambda function (5 min)
 
