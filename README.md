@@ -1,4 +1,4 @@
-# Prompts are requests, policies are rules
+# Prompts Are Not Guardrails: Securing AI Agents Beyond the Prompt on AWS
 
 A one-hour, hands-on workshop for AWS User Group meetups. Everything happens in the AWS console in your browser. You don't install anything.
 

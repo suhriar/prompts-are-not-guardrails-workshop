@@ -1,4 +1,4 @@
-# Prompt itu permintaan, policy itu aturan
+# Prompts Are Not Guardrails: mengamankan AI agent di AWS, tidak cukup lewat prompt
 
 Workshop hands-on satu jam untuk meetup AWS User Group. Semuanya dikerjakan di AWS console lewat browser, jadi tidak ada yang perlu di-install.
 

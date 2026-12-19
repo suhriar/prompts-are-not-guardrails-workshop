@@ -1,4 +1,4 @@
-"""Refund assistant for the workshop "Prompts are requests, policies are rules".
+"""Refund assistant for the workshop "Prompts Are Not Guardrails".
 
 The model reads the customer's message and may propose a refund by calling the
 issue_refund tool. The model does not pay anything. This code decides whether
