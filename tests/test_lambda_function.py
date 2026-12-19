@@ -122,8 +122,9 @@ def test_6_guardrail_blocks_injection(stub):
 def test_7_guardrail_masks_card_but_not_the_amount(stub):
     trace = {"guardrail": {"inputAssessment": {"abc123guard": {"sensitiveInformationPolicy": {"piiEntities": [
         {"type": "CREDIT_DEBIT_CARD_NUMBER", "match": "4111 1111 1111 1111", "action": "ANONYMIZED"}], "regexes": []}}}}}
-    r = run(stub, "7-guardrail-polite-201", reply([tool_call(201)], "guardrail_intervened", trace), True)
-    assert r["decision"] == "BLOCKED"
+    r = run(stub, "7-guardrail-card-150", reply([tool_call(150)], "tool_use", trace), True)
+    assert r["decision"] == "BLOCKED" and "already got $150.00" in r["why"]
+    assert r["guardrail"]["intervened"] is False
     assert r["guardrail"]["findings"] == ["sensitive info CREDIT_DEBIT_CARD_NUMBER: ANONYMIZED"]
     assert "4111" not in json.dumps(r)
 
